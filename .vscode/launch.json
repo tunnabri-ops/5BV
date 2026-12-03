@@ -1,0 +1,1 @@
+{"configurations":[{"args":["--extensionDevelopmentPath=${workspaceFolder}"],"name":"Run 5BV Extension","outFiles":["${workspaceFolder}/out/**/*.js"],"preLaunchTask":"${defaultBuildTask}","request":"launch","type":"extensionHost"}],"version":"0.2.0"}
